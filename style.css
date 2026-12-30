@@ -74,3 +74,4 @@ details.ans{border:1px solid var(--ln);border-radius:12px;background:var(--sf);p
 @media screen and (max-width:640px){#zoom img{width:max(100%,1050px);max-width:none}article h1{hyphens:manual}.ct{white-space:normal}td:first-child[data-l]::before{display:none}}
 @media print{h1,h2{color:#000}}
 figcaption{text-align:left}.ht h1 span{display:inline;color:inherit;white-space:nowrap}@media(max-width:360px){.brand{font-size:18px}}
+.toc .f span,.pt .f span{display:none}.pt .f a{grid-template-columns:1fr}
